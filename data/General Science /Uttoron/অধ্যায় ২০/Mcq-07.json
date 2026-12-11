@@ -1,0 +1,368 @@
+{
+  "subject": "সাধারণ বিজ্ঞান",
+  "chapter": "ব্যাকটেরিয়ার উপকারিতা ও ম্যালেরিয়া জীবাণু",
+  "negativeMark": 0.5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "ভিনেগার তৈরিতে কোন ব্যাকটেরিয়া সাহায্য করে?",
+      "options": [
+        "Acetobacter xylinum",
+        "Lactobacillus acidophilus",
+        "Clostridium acetobutylicum",
+        "Rhizobium"
+      ],
+      "correctIndex": 0,
+      "explanation": "Acetobacter xylinum নামক ব্যাকটেরিয়া ভিনেগার তৈরিতে সাহায্য করে।"
+    },
+    {
+      "id": 2,
+      "question": "ল্যাকটিক অ্যাসিড প্রস্তুত করতে কোন ব্যাকটেরিয়া ব্যবহৃত হয়?",
+      "options": [
+        "Azotobacter",
+        "Lactobacillus acidophilus",
+        "Pseudomonas",
+        "Bacillus"
+      ],
+      "correctIndex": 1,
+      "explanation": "Lactobacillus acidophilus নামক ব্যাকটেরিয়া ল্যাকটিক অ্যাসিড প্রস্তুতিতে সাহায্য করে।"
+    },
+    {
+      "id": 3,
+      "question": "অ্যাসিটোন প্রস্তুতিতে কোন ব্যাকটেরিয়া সাহায্য করে?",
+      "options": [
+        "Clostridium acetobutylicum",
+        "Acetobacter xylinum",
+        "Rhizobium",
+        "E. coli"
+      ],
+      "correctIndex": 0,
+      "explanation": "Clostridium acetobutylicum নামক ব্যাকটেরিয়া অ্যাসিটোন প্রস্তুতিতে সাহায্য করে।"
+    },
+    {
+      "id": 4,
+      "question": "শিম জাতীয় উদ্ভিদে নাইট্রোজেনকে নাইট্রেটে পরিণত করে কোন ব্যাকটেরিয়া?",
+      "options": [
+        "Azotobacter",
+        "Rhizobium",
+        "Clostridium",
+        "Pseudomonas"
+      ],
+      "correctIndex": 1,
+      "explanation": "Rhizobium নামক ব্যাকটেরিয়া শিম জাতীয় উদ্ভিদে নাইট্রোজেনকে নাইট্রেটে পরিণত করে।"
+    },
+    {
+      "id": 5,
+      "question": "সরাসরি বায়ু হতে নাইট্রোজেন নিয়ে নাইট্রোজেন গঠিত যৌগ গঠন করে মাটির উর্বরতা বৃদ্ধি করে কোন ব্যাকটেরিয়াগুলো?",
+      "options": [
+        "Azotobacter, Clostridium, Pseudomonas",
+        "E. coli, Agrobacterium, Bacillus",
+        "Rhizobium, Lactobacillus, Acetobacter",
+        "Bacillus, E. coli, Pseudomonas"
+      ],
+      "correctIndex": 0,
+      "explanation": "Azotobacter, Clostridium ও Pseudomonas সরাসরি বায়ু হতে নাইট্রোজেন নিয়ে নাইট্রোজেন গঠিত যৌগ গঠন করে মাটির উর্বরতা বৃদ্ধি করে।"
+    },
+    {
+      "id": 6,
+      "question": "মানবদেহের অন্ত্রে থেকে পরিপাকে সাহায্য করে ও ভিটামিন B কমপ্লেক্স তৈরি করে কোনটি?",
+      "options": [
+        "Rhizobium",
+        "E. coli",
+        "Agrobacterium",
+        "Bacillus"
+      ],
+      "correctIndex": 1,
+      "explanation": "E. coli মানবদেহের অন্ত্রে থেকে পরিপাকে সাহায্য করে ও ভিটামিন B কমপ্লেক্স তৈরি করে।"
+    },
+    {
+      "id": 7,
+      "question": "জিন প্রকৌশলে কোন ব্যাকটেরিয়া ব্যবহার করা হয়?",
+      "options": [
+        "E. coli ও Agrobacterium",
+        "Rhizobium ও Clostridium",
+        "Azotobacter ও Pseudomonas",
+        "Lactobacillus ও Acetobacter"
+      ],
+      "correctIndex": 0,
+      "explanation": "জিন প্রকৌশলে E. coli ও Agrobacterium ব্যাকটেরিয়া ব্যবহার করা হয়।"
+    },
+    {
+      "id": 8,
+      "question": "ব্যাকটেরিয়া হতে কোন অ্যান্টিবায়োটিক ঔষধ তৈরি করা হয়?",
+      "options": [
+        "সাবলিটিন ও পলিমিক্সিন",
+        "কুইনিন ও ক্লোরোকুইন",
+        "পেনিসিলিন ও স্ট্রেপ্টোমাইসিন",
+        "মেফ্লোকুইন ও সালফাডক্সিন"
+      ],
+      "correctIndex": 0,
+      "explanation": "ব্যাকটেরিয়া হতে সাবলিটিন, পলিমিক্সিন প্রভৃতি গুরুত্বপূর্ণ অ্যান্টিবায়োটিক ঔষধ তৈরি করা হয়।"
+    },
+    {
+      "id": 9,
+      "question": "বায়োগ্যাস বা জৈব গ্যাস তৈরিতে কোন ব্যাকটেরিয়াগুলো সাহায্য করে?",
+      "options": [
+        "Bacillus, E. coli, Clostridium",
+        "Rhizobium, Azotobacter, Pseudomonas",
+        "Lactobacillus, Acetobacter, Agrobacterium",
+        "Clostridium, Rhizobium, E. coli"
+      ],
+      "correctIndex": 0,
+      "explanation": "বায়োগ্যাস বা জৈব গ্যাস তৈরিতে Bacillus, E. coli ও Clostridium ব্যাকটেরিয়া সাহায্য করে।"
+    },
+    {
+      "id": 10,
+      "question": "যক্ষ্মা রোগের প্রতিষেধক টিকা কোনটি?",
+      "options": [
+        "T.T",
+        "B.C.G",
+        "Pentavaccine",
+        "টাইফয়েড ভ্যাকসিন"
+      ],
+      "correctIndex": 1,
+      "explanation": "ছক অনুযায়ী যক্ষ্মা রোগের প্রতিষেধক হলো B.C.G।"
+    },
+    {
+      "id": 11,
+      "question": "'Pentavaccine' কোন রোগগুলোর প্রতিষেধক হিসেবে ছকে উল্লেখ আছে?",
+      "options": [
+        "যক্ষ্মা, ধনুষ্টংকার, টাইফয়েড ও কলেরা",
+        "Hepatitis-B, হুপিং কাশি, ডিপথেরিয়া ও মেনিনজাইটিস",
+        "ডিপথেরিয়া, যক্ষ্মা, হুপিং কাশি ও টাইফয়েড",
+        "Hepatitis-B, ধনুষ্টংকার, মেনিনজাইটিস ও যক্ষ্মা"
+      ],
+      "correctIndex": 1,
+      "explanation": "ছক অনুযায়ী Hepatitis-B, হুপিং কাশি, ডিপথেরিয়া ও মেনিনজাইটিস রোগের প্রতিষেধক হলো Pentavaccine।"
+    },
+    {
+      "id": 12,
+      "question": "ধনুষ্টংকারের প্রতিষেধক কোনটি?",
+      "options": [
+        "B.C.G",
+        "T.T",
+        "Pentavaccine",
+        "Mosquirix"
+      ],
+      "correctIndex": 1,
+      "explanation": "ছক অনুযায়ী ধনুষ্টংকারের প্রতিষেধক হলো T.T।"
+    },
+    {
+      "id": 13,
+      "question": "কে কত সালে ম্যালেরিয়া জীবাণু আবিষ্কার করেন?",
+      "options": [
+        "স্যার রোনাল্ড রস, ১৮৯৭ সালে",
+        "ফরাসি ডাক্তার চার্লস ল্যাভেরন, ১৮৮০ সালে",
+        "অ্যান্টনি ভন লিউয়েনহুক, ১৬৭৫ সালে",
+        "C. G. Ehrenberg, ১৮২৯ সালে"
+      ],
+      "correctIndex": 1,
+      "explanation": "১৮৮০ সালে ফরাসি ডাক্তার চার্লস ল্যাভেরন ম্যালেরিয়া জীবাণু আবিষ্কার করেন।"
+    },
+    {
+      "id": 14,
+      "question": "কোন মশকী ম্যালেরিয়া পরজীবী বহন করে এবং কে তা প্রমাণ করেন?",
+      "options": [
+        "কিউলেক্স মশকী; চার্লস ল্যাভেরন",
+        "অ্যানোফিলিস মশকী; স্যার রোনাল্ড রস (১৮৯৭ সালে)",
+        "এডিস মশকী; স্যার রোনাল্ড রস (১৮৮০ সালে)",
+        "অ্যানোফিলিস মশকী; চার্লস ল্যাভেরন (১৮৯৭ সালে)"
+      ],
+      "correctIndex": 1,
+      "explanation": "১৮৯৭ সালে ইংরেজ ডাক্তার স্যার রোনাল্ড রস প্রমাণ করেন যে অ্যানোফিলিস মশকী ম্যালেরিয়া পরজীবী বহন করে।"
+    },
+    {
+      "id": 15,
+      "question": "ম্যালেরিয়া রোগের কারণ কোনটি?",
+      "options": [
+        "ব্যাকটেরিয়া",
+        "ভাইরাস",
+        "প্লাজমোডিয়াম (Plasmodium) নামক প্রোটোজোয়া অণুজীব",
+        "ছত্রাক"
+      ],
+      "correctIndex": 2,
+      "explanation": "প্লাজমোডিয়াম (Plasmodium) নামক এক ধরনের প্রোটোজোয়া অণুজীবের কারণে ম্যালেরিয়া রোগ হয়।"
+    },
+    {
+      "id": 16,
+      "question": "সংক্রমিত স্ত্রী অ্যানোফিলিস মশা কামড় দিলে ম্যালেরিয়া জীবাণু মানুষের রক্তে প্রবেশ করে শেষে কোথায় পৌঁছায়?",
+      "options": [
+        "ফুসফুসে",
+        "যকৃতে",
+        "হৃৎপিণ্ডে",
+        "বৃক্কে"
+      ],
+      "correctIndex": 1,
+      "explanation": "সংক্রমিত স্ত্রী মশা কামড় দিলে লারার মাধ্যমে ম্যালেরিয়া জীবাণু মানুষের রক্তে প্রবেশ করে এবং শেষে যকৃতে পৌঁছায়, যেখানে তারা পরিপক্ব হয় ও বংশবৃদ্ধি করে।"
+    },
+    {
+      "id": 17,
+      "question": "Plasmodium মোট কত ধরনের?",
+      "options": [
+        "৩ ধরনের",
+        "৪ ধরনের",
+        "৫ ধরনের",
+        "৬ ধরনের"
+      ],
+      "correctIndex": 2,
+      "explanation": "Plasmodium পাঁচ ধরনের: Plasmodium falciparum, Plasmodium malariae, Plasmodium ovale, Plasmodium vivax এবং Plasmodium knowlesi।"
+    },
+    {
+      "id": 18,
+      "question": "নিচের কোনটি Plasmodium-এর একটি প্রজাতি নয়?",
+      "options": [
+        "Plasmodium falciparum",
+        "Plasmodium vivax",
+        "Plasmodium knowlesi",
+        "Plasmodium entamoeba"
+      ],
+      "correctIndex": 3,
+      "explanation": "পাঠ্যে উল্লেখিত পাঁচটি প্রজাতি হলো falciparum, malariae, ovale, vivax এবং knowlesi।"
+    },
+    {
+      "id": 19,
+      "question": "বাংলাদেশে ম্যালেরিয়া রোগীর কত শতাংশ Plasmodium falciparum এর সংক্রমণের জন্য হয়ে থাকে?",
+      "options": [
+        "৫০%",
+        "৭০%",
+        "৮০%",
+        "৯০%"
+      ],
+      "correctIndex": 2,
+      "explanation": "বাংলাদেশে ম্যালেরিয়া রোগীর ৮০% Plasmodium falciparum এর সংক্রমণের জন্য হয়ে থাকে।"
+    },
+    {
+      "id": 20,
+      "question": "বাংলাদেশের কোন অঞ্চলে ম্যালেরিয়ার প্রকোপ সবচেয়ে বেশি?",
+      "options": [
+        "উত্তরাঞ্চল ও বরেন্দ্রভূমি",
+        "পার্বত্য চট্টগ্রাম এবং কক্সবাজার জেলায়",
+        "সুন্দরবন ও খুলনা অঞ্চলে",
+        "সিলেট ও হাওর অঞ্চলে"
+      ],
+      "correctIndex": 1,
+      "explanation": "বাংলাদেশে পার্বত্য চট্টগ্রাম এবং কক্সবাজার জেলায় ম্যালেরিয়ার প্রকোপ সবচেয়ে বেশি।"
+    },
+    {
+      "id": 21,
+      "question": "ম্যালেরিয়ার সাধারণ লক্ষণ কী?",
+      "options": [
+        "কাশি ও শ্বাসকষ্ট",
+        "জ্বর ও মাথা ব্যথা",
+        "ত্বকে ফুসকুড়ি ও গাঁটে ব্যথা",
+        "জন্ডিস ও বমি"
+      ],
+      "correctIndex": 1,
+      "explanation": "ম্যালেরিয়ার সাধারণ লক্ষণ হলো জ্বর ও মাথা ব্যথা, যা গুরুতর ক্ষেত্রে মৃত্যুর কারণ হতে পারে।"
+    },
+    {
+      "id": 22,
+      "question": "ম্যালেরিয়ার চিকিৎসায় ব্যবহৃত ঔষধগুলোর মধ্যে কোনটি সঠিক?",
+      "options": [
+        "ক্লোরোকুইন, কুইনিন সালফেট, মেফ্লোকুইন ও পাইরিমেথামিন",
+        "প্যারাসিটামল, অ্যাসপিরিন ও ইবুপ্রোফেন",
+        "অ্যামোক্সিসিলিন, অ্যাজিথ্রোমাইসিন ও সিপ্রোফ্লোক্সাসিন",
+        "ইনসুলিন, মেটফরমিন ও অ্যাটোরভাস্ট্যাটিন"
+      ],
+      "correctIndex": 0,
+      "explanation": "ম্যালেরিয়ার চিকিৎসায় ক্লোরোকুইন, হাইড্রক্সি ক্লোরোকুইন, কুইনিন সালফেট, মেফ্লোকুইন, সালফাডক্সিন ও পাইরিমেথামিন ব্যবহৃত হয়।"
+    },
+    {
+      "id": 23,
+      "question": "'কুইনিন' কোন গাছের ছাল থেকে পাওয়া যায়?",
+      "options": [
+        "নিম গাছ",
+        "সিনকোনা গাছ",
+        "অর্জুন গাছ",
+        "তুলসী গাছ"
+      ],
+      "correctIndex": 1,
+      "explanation": "'কুইনিন' সিনকোনা গাছের ছাল থেকে পাওয়া যায়।"
+    },
+    {
+      "id": 24,
+      "question": "কোন অ্যামিবা দ্বারা মানুষের আমাশয় রোগ হয়?",
+      "options": [
+        "Plasmodium vivax",
+        "Entamoeba histolytica",
+        "Rhizobium leguminosarum",
+        "Clostridium botulinum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Entamoeba histolytica নামক এক প্রকার অ্যামিবা দ্বারা মানুষের আমাশয় রোগ হয়।"
+    },
+    {
+      "id": 25,
+      "question": "Entamoeba histolytica মানুষের দেহে কী সৃষ্টি করে?",
+      "options": [
+        "ম্যালেরিয়া",
+        "অ্যামিবিক ডিসেন্ট্রি",
+        "টাইফয়েড",
+        "যক্ষ্মা"
+      ],
+      "correctIndex": 1,
+      "explanation": "Entamoeba histolytica দ্বারা মানুষের আমাশয় রোগ হয় এবং একে অ্যামিবিক ডিসেন্ট্রি বলে।"
+    },
+    {
+      "id": 26,
+      "question": "বিশ্বের প্রথম ম্যালেরিয়া প্রতিষেধক টিকার নাম কী?",
+      "options": [
+        "B.C.G",
+        "Pentavaccine",
+        "Mosquirix (RTS, S/AS01)",
+        "T.T"
+      ],
+      "correctIndex": 2,
+      "explanation": "বিশ্বের প্রথম ম্যালেরিয়া প্রতিষেধক টিকা \"Mosquirix\" যা RTS, S/AS01 নামে পরিচিত।"
+    },
+    {
+      "id": 27,
+      "question": "Mosquirix টিকা কোন জীবাণুর বিরুদ্ধে কার্যকর অ্যান্টিবডি উৎপাদনে সক্ষম?",
+      "options": [
+        "Plasmodium vivax",
+        "Plasmodium falciparum",
+        "Entamoeba histolytica",
+        "Plasmodium malariae"
+      ],
+      "correctIndex": 1,
+      "explanation": "Mosquirix টিকা Plasmodium falciparum জীবাণুর বিরুদ্ধে কার্যকর অ্যান্টিবডি উৎপাদনে সক্ষম।"
+    },
+    {
+      "id": 28,
+      "question": "জেনেটিক বা বংশগত রোগ কাকে বলে?",
+      "options": [
+        "যে রোগ মশার কামড়ে ছড়ায়",
+        "যে রোগ মা বা বাবা থেকে সন্তানের দেহে সঞ্চারিত হয়",
+        "যে রোগ দূষিত পানিতে হয়",
+        "যে রোগ অ্যান্টিবায়োটিক দিয়ে সারে"
+      ],
+      "correctIndex": 1,
+      "explanation": "জেনেটিক বা বংশগত রোগ হলো সেসব রোগ যা মা বা বাবা থেকে সন্তানের দেহে সঞ্চারিত হয়।"
+    },
+    {
+      "id": 29,
+      "question": "নিচের কোনটি একটি জেনেটিক বা বংশগত রোগ?",
+      "options": [
+        "হিমোফিলিয়া",
+        "ম্যালেরিয়া",
+        "কলেরা",
+        "ডিপথেরিয়া"
+      ],
+      "correctIndex": 0,
+      "explanation": "বইয়ের তথ্য অনুযায়ী হিমোফিলিয়া, থ্যালাসেমিয়া, ডায়াবেটিস ইত্যাদি বংশগত রোগের উদাহরণ।"
+    },
+    {
+      "id": 30,
+      "question": "থ্যালাসেমিয়া ও ডায়াবেটিস কোন ধরনের রোগের উদাহরণ হিসেবে উল্লেখ করা হয়েছে?",
+      "options": [
+        "ব্যাকটেরিয়াজনিত রোগ",
+        "জেনেটিক বা বংশগত রোগ",
+        "প্রোটোজোয়াজনিত রোগ",
+        "ছত্রাকজনিত রোগ"
+      ],
+      "correctIndex": 1,
+      "explanation": "পাঠ্য অনুযায়ী হিমোফিলিয়া, থ্যালাসেমিয়া ও ডায়াবেটিস জেনেটিক বা বংশগত রোগ।"
+    }
+  ]
+}
+
