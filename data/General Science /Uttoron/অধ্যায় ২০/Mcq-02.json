@@ -1,0 +1,848 @@
+{
+  "subject": "General Science",
+  "chapter": "অণুজীব ও ভাইরাসের গঠন",
+  "negativeMark": 0.5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "নিউক্লিক এসিডের ধরন অনুযায়ী ভাইরাসকে কয় ভাগে ভাগ করা যায়?",
+      "options": [
+        "২ ভাগে",
+        "৩ ভাগে",
+        "৪ ভাগে",
+        "৫ ভাগে"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 2,
+      "question": "যে ভাইরাসে নিউক্লিক এসিড হিসেবে DNA থাকে, তাদের কী বলে?",
+      "options": [
+        "RNA ভাইরাস",
+        "DNA ভাইরাস",
+        "রেট্রোভাইরাস",
+        "ফাজ ভাইরাস"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": 3,
+      "question": "যে ভাইরাসে নিউক্লিক এসিড হিসেবে RNA থাকে, তাদের কী বলে?",
+      "options": [
+        "DNA ভাইরাস",
+        "RNA ভাইরাস",
+        "ভিরয়েড",
+        "প্রিয়ন"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": 4,
+      "question": "নিচের কোনটি DNA ভাইরাসের উদাহরণ?",
+      "options": [
+        "হেপাটাইটিস-বি",
+        "কোভিড-(SARS-CoV-2)",
+        "র‍্যাবিস ভাইরাস",
+        "জিকা ভাইরাস"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 5,
+      "question": "নিচের কোনটি DNA ভাইরাস?",
+      "options": [
+        "হার্পিস",
+        "পোলিও",
+        "মাম্পস",
+        "ইবোলা"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 6,
+      "question": "নিচের কোনটি একটি DNA ভাইরাস?",
+      "options": [
+        "স্মলপক্স",
+        "ডেঙ্গু জ্বর ভাইরাস",
+        "চিকুনগুনিয়া ভাইরাস",
+        "ইনফ্লুয়েঞ্জা-এ ভাইরাস"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 7,
+      "question": "নিচের কোনটি DNA ভাইরাসের অন্তর্ভুক্ত?",
+      "options": [
+        "ভ্যাক্সিনিয়া",
+        "HIV",
+        "নিপাহ ভাইরাস",
+        "ওয়েস্ট নাইল ভাইরাস"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 8,
+      "question": "T_2 ফাজ কোন ধরনের ভাইরাস?",
+      "options": [
+        "RNA ভাইরাস",
+        "DNA ভাইরাস",
+        "ভিরয়েড",
+        "প্রিয়ন"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": 9,
+      "question": "TIV (Tipula Iridescent Virus) কোন শ্রেণির ভাইরাস?",
+      "options": [
+        "RNA ভাইরাস",
+        "DNA ভাইরাস",
+        "ভিরয়েড",
+        "প্রিয়ন"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": 10,
+      "question": "হিউম্যান প্যাপিলোমা ভাইরাস (HPV) কোন ধরনের নিউক্লিক এসিড বহন করে?",
+      "options": [
+        "RNA",
+        "DNA",
+        "উভয়ই",
+        "কোনোটিই নয়"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": 11,
+      "question": "ভ্যারিওলা ভাইরাস (Variola Virus) কোন ধরনের ভাইরাস?",
+      "options": [
+        "DNA ভাইরাস",
+        "RNA ভাইরাস",
+        "প্রিয়ন",
+        "ভিরয়েড"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 12,
+      "question": "হার্পিস ভাইরাস (Herpes Virus) কোন শ্রেণির অন্তর্ভুক্ত?",
+      "options": [
+        "DNA ভাইরাস",
+        "RNA ভাইরাস",
+        "ব্যাকটেরিওফাজ",
+        "ভিরয়েড"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 13,
+      "question": "নিচের কোনটি একটি RNA ভাইরাস?",
+      "options": [
+        "কোভিড-(SARS-CoV-2)",
+        "ভ্যাক্সিনিয়া",
+        "হার্পিস",
+        "T_2 ফাজ"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 14,
+      "question": "নিচের কোনটি RNA ভাইরাসের উদাহরণ?",
+      "options": [
+        "হেপাটাইটিস-এ, সি, ই",
+        "হেপাটাইটিস-বি",
+        "স্মলপক্স",
+        "TIV"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 15,
+      "question": "ইনফ্লুয়েঞ্জা-এ এবং ওয়েস্ট নাইল ভাইরাস কোন ধরনের ভাইরাস?",
+      "options": [
+        "DNA ভাইরাস",
+        "RNA ভাইরাস",
+        "ভিরয়েড",
+        "প্রিয়ন"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": 16,
+      "question": "র‍্যাবিস ভাইরাস এবং চিকুনগুনিয়া ভাইরাস কোন শ্রেণির ভাইরাস?",
+      "options": [
+        "DNA ভাইরাস",
+        "RNA ভাইরাস",
+        "ব্যাকটেরিওফাজ",
+        "ভিরয়েড"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": 17,
+      "question": "ইবোলা, পোলিও এবং মাম্পস ভাইরাস কোন ধরনের ভাইরাস?",
+      "options": [
+        "DNA ভাইরাস",
+        "RNA ভাইরাস",
+        "ভিরয়েড",
+        "প্রিয়ন"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": 18,
+      "question": "জিকা এবং হাম ভাইরাস কোন শ্রেণির অন্তর্ভুক্ত?",
+      "options": [
+        "DNA ভাইরাস",
+        "RNA ভাইরাস",
+        "ভিরয়েড",
+        "প্রিয়ন"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": 19,
+      "question": "বার্ড ফ্লু (H_5N_1) ও সোয়াইন ফ্লু (H_1N_1) কোন ধরনের ভাইরাস?",
+      "options": [
+        "DNA ভাইরাস",
+        "RNA ভাইরাস",
+        "ভিরয়েড",
+        "প্রিয়ন"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": 20,
+      "question": "নিপাহ ভাইরাস (Nipah Virus) ও ফ্লাভিভাইরাস (Flavivirus) কোন ধরনের ভাইরাস?",
+      "options": [
+        "DNA ভাইরাস",
+        "RNA ভাইরাস",
+        "ব্যাকটেরিওফাজ",
+        "ভিরয়েড"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": 21,
+      "question": "হাম সৃষ্টিকারী Rubeola Virus কোন শ্রেণির ভাইরাস?",
+      "options": [
+        "DNA ভাইরাস",
+        "RNA ভাইরাস",
+        "ভিরয়েড",
+        "প্রিয়ন"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": 22,
+      "question": "ফ্লু সৃষ্টিকারী Influenza Virus কোন ধরনের ভাইরাস?",
+      "options": [
+        "DNA ভাইরাস",
+        "RNA ভাইরাস",
+        "ব্যাকটেরিওফাজ",
+        "ভিরয়েড"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": 23,
+      "question": "মুরগির রানীক্ষেত (নিউক্যাসল) রোগ সৃষ্টিকারী NDV কোন ধরনের ভাইরাস?",
+      "options": [
+        "DNA ভাইরাস",
+        "RNA ভাইরাস",
+        "ভিরয়েড",
+        "প্রিয়ন"
+      ],
+      "correctIndex": 1,
+      "explanation": ""
+    },
+    {
+      "id": 24,
+      "question": "কোন জোড়ার উভয় ভাইরাসই DNA ভাইরাস?",
+      "options": [
+        "হেপাটাইটিস-বি ও হার্পিস",
+        "কোভিড-(SARS-CoV-2) ও ভ্যাক্সিনিয়া",
+        "র‍্যাবিস ও T_2 ফাজ",
+        "পোলিও ও স্মলপক্স"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 25,
+      "question": "কোন জোড়ার উভয় ভাইরাসই RNA ভাইরাস?",
+      "options": [
+        "জিকা ও ইবোলা",
+        "ভ্যাক্সিনিয়া ও নিপাহ",
+        "হার্পিস ও মাম্পস",
+        "T_2 ফাজ ও পোলিও"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 26,
+      "question": "কোনটি ব্যতিক্রম? (DNA বনাম RNA ভাইরাস বিবেচনায়)",
+      "options": [
+        "স্মলপক্স",
+        "ভ্যাক্সিনিয়া",
+        "হার্পিস",
+        "চিকুনগুনিয়া ভাইরাস"
+      ],
+      "correctIndex": 3,
+      "explanation": ""
+    },
+    {
+      "id": 27,
+      "question": "কোনটি ব্যতিক্রম? (DNA বনাম RNA ভাইরাস বিবেচনায়)",
+      "options": [
+        "কোভিড-(SARS-CoV-2)",
+        "জিকা ভাইরাস",
+        "ডেঙ্গু জ্বর ভাইরাস",
+        "হেপাটাইটিস-বি"
+      ],
+      "correctIndex": 3,
+      "explanation": ""
+    },
+    {
+      "id": 28,
+      "question": "রেট্রোভাইরাসে ভাইরাস RNA থেকে কী তৈরি হয়?",
+      "options": [
+        "DNA",
+        "প্রোটিন",
+        "লিপিড",
+        "কার্বোহাইড্রেট"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 29,
+      "question": "রেট্রোভাইরাসের উদাহরণ কোনটি?",
+      "options": [
+        "HIV",
+        "TIV",
+        "T_2 ফাজ",
+        "ভ্যাক্সিনিয়া"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 30,
+      "question": "তালিকায় থাকা রোগগুলোর মধ্যে কোনটি জন্ডিস (Jaundice) সৃষ্টিকারী ভাইরাস হিসেবে চিহ্নিত?",
+      "options": [
+        "Hepatitis B Virus",
+        "Flavivirus",
+        "Nipah Virus",
+        "Rubeola Virus"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 31,
+      "question": "ভাইরাস হলো—",
+      "options": [
+        "বাধ্যতামূলক পরজীবী (Obligate parasite)",
+        "স্বাধীনজীবী জীব",
+        "মৃতজীবী জীব",
+        "স্বভোজী জীব"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 32,
+      "question": "জীবকোষের বাইরে ভাইরাস কীভাবে থাকে?",
+      "options": [
+        "রাসায়নিক কণার (Crystal) মতো নিষ্ক্রিয় থাকে",
+        "সক্রিয়ভাবে বংশবৃদ্ধি করে",
+        "শ্বসন প্রক্রিয়া চালায়",
+        "পুষ্টি শোষণ করে"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 33,
+      "question": "ব্যাকটেরিয়া রোধক ফিল্টারের মধ্য দিয়ে কী পাস হতে পারে না?",
+      "options": [
+        "ব্যাকটেরিয়া",
+        "ভাইরাস",
+        "ভিরয়েড",
+        "প্রিয়ন"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 34,
+      "question": "ভাইরাস কোন প্রকৃতির কণা?",
+      "options": [
+        "অতি-আণুবীক্ষণিক (Ultramicroscopic)",
+        "আণুবীক্ষণিক",
+        "খালি চোখে দৃশ্যমান",
+        "সামষ্টিক কণা"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 35,
+      "question": "ব্যাকটেরিওফাজ কী?",
+      "options": [
+        "ব্যাকটেরিয়া বিধ্বংসী ভাইরাস",
+        "উদ্ভিদ ভাইরাস",
+        "ছত্রাক ভাইরাস",
+        "প্রোটিন কণা"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 36,
+      "question": "'ফাজ' (Phage) একটি গ্রিক শব্দ, যার অর্থ কী?",
+      "options": [
+        "ভক্ষণ করা (to eat)",
+        "আক্রমণ করা",
+        "ধ্বংস করা",
+        "বিভক্ত হওয়া"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 37,
+      "question": "T_2 ফাজ-এর দেহ অনেকটা কিসের মতো?",
+      "options": [
+        "ব্যাঙাচির মতো",
+        "সাপের মতো",
+        "ছাতার মতো",
+        "বলের মতো"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 38,
+      "question": "T_2 ফাজ-এর দেহ কয়টি প্রধান খণ্ডে বিভক্ত ও কী কী?",
+      "options": [
+        "২টি খণ্ড: মাথা ও লেজ",
+        "১টি খণ্ড: মাথা",
+        "৩টি খণ্ড: মাথা, গলা ও লেজ",
+        "৪টি খণ্ড: মাথা, কলার, লেজ ও স্পর্শক তন্তু"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 39,
+      "question": "ষড়ভুজাকৃতির প্রোটিন দিয়ে তৈরি T_2 ফাজ-এর মাথার ভেতর কী থাকে?",
+      "options": [
+        "প্যাঁচানো দ্বিসূত্রক DNA",
+        "একসূত্রক RNA",
+        "রাইবোজোম",
+        "মাইটোকন্ড্রিয়া"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 40,
+      "question": "T_2 ফাজ-এর লেজটি কেমন?",
+      "options": [
+        "লম্বা ফাঁপা নলের মতো",
+        "ছোট ও নিরেট",
+        "গোলাকার",
+        "শাখা-প্রশাখাযুক্ত"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 41,
+      "question": "T_2 ফাজ-এর লেজের উপরিভাগে চাকতির মতো কী থাকে?",
+      "options": [
+        "একটি কলার",
+        "একটি স্পাইক",
+        "একটি ক্যাপসিড",
+        "একটি নিউক্লিয়াস"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 42,
+      "question": "T_2 ফাজ-এর লেজের শেষ মাথায় কী থাকে?",
+      "options": [
+        "একটি বেসপ্লেট, কাঁটার মতো স্পাইক ও ছয়টি স্পর্শক তন্তু",
+        "কেবল কলার ও নিউক্লিয়াস",
+        "রাইবোজোম ও কলার",
+        "একটি প্রোটিন আবরণ ও RNA"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 43,
+      "question": "T_2 ফাজ কোন ব্যাকটেরিয়াকে আক্রমণ করে?",
+      "options": [
+        "E. coli ব্যাকটেরিয়াকে",
+        "Vibrio cholerae ব্যাকটেরিয়াকে",
+        "Salmonella typhi ব্যাকটেরিয়াকে",
+        "Bacillus anthracis ব্যাকটেরিয়াকে"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 44,
+      "question": "ব্যাকটেরিয়ার দেহে ছিদ্র করে T_2 ফাজ ভেতরে কী ঢুকিয়ে দেয়?",
+      "options": [
+        "নিজের DNA",
+        "প্রোটিন আবরণ",
+        "কলার",
+        "স্পর্শক তন্তু"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 45,
+      "question": "ব্যাকটেরিয়ার কোষের উপাদান ব্যবহার করে T_2 ফাজ কী তৈরি করে?",
+      "options": [
+        "ভাইরাসের অসংখ্য প্রতিলিপি",
+        "নতুন ব্যাকটেরিয়া কোষ",
+        "ক্লোরোফিল",
+        "অ্যান্টিবায়োটিক"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 46,
+      "question": "এক সময় ব্যাকটেরিয়া দেহ বিদীর্ণ করে কী বের হয়ে আসে?",
+      "options": [
+        "নতুন ভাইরাসগুলো",
+        "কেবল DNA অণু",
+        "প্রোটিন কণা",
+        "স্পোর"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 47,
+      "question": "মাত্র কত মিনিটে T_2 ফাজ নিজেদের প্রায় ৩০০টি কপি তৈরি করতে পারে?",
+      "options": [
+        "৩০ মিনিটে",
+        "১০ মিনিটে",
+        "১৫ মিনিটে",
+        "৬০ মিনিটে"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 48,
+      "question": "প্রতিটি T_2 ভাইরাস পরবর্তীতে কী করে?",
+      "options": [
+        "নতুন ব্যাকটেরিয়াকে আক্রমণ করে",
+        "উদ্ভিদের পাতায় সালোকসংশ্লেষণ করে",
+        "মাটিতে জৈব সার তৈরি করে",
+        "নিষ্ক্রিয় স্ফটিকে পরিণত হয়"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 49,
+      "question": "নিচের কোনটি T_2 ফাজ-এর গঠনগত অংশ নয়?",
+      "options": [
+        "রাইবোজোম",
+        "মাথা",
+        "লেজ",
+        "বেসপ্লেট"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 50,
+      "question": "T_2 ফাজ-এর স্পর্শক তন্তুর সংখ্যা কত?",
+      "options": [
+        "ছয়টি",
+        "চারটি",
+        "আটটি",
+        "দুটি"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 51,
+      "question": "নিচের কোনটি উদ্ভিদের ভাইরাসজনিত রোগ?",
+      "options": [
+        "তামাকের মোজাইক রোগ",
+        "হার্পিস",
+        "গুটি বসন্ত",
+        "হিউম্যান প্যাপিলোমা"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 52,
+      "question": "নিচের কোনটি উদ্ভিদের ভাইরাসজনিত রোগ?",
+      "options": [
+        "গোলাপের মোজাইক রোগ ও শিমের মোজাইক রোগ",
+        "জলবসন্ত ও মাম্পস",
+        "পোলিও ও জলাতঙ্ক",
+        "ডেঙ্গু জ্বর ও জিকা জ্বর"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 53,
+      "question": "ধানের টুংরো রোগ কোন ধরনের রোগ?",
+      "options": [
+        "উদ্ভিদের ভাইরাসজনিত রোগ",
+        "প্রাণিদের ভাইরাসজনিত রোগ",
+        "ব্যাকটেরিয়াজনিত রোগ",
+        "ছত্রাকজনিত রোগ"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 54,
+      "question": "টমেটোর বুশিষ্ট্যান্ট রোগ কোন শ্রেণির রোগ?",
+      "options": [
+        "উদ্ভিদের ভাইরাসজনিত রোগ",
+        "প্রাণিদের ভাইরাসজনিত রোগ",
+        "ব্যাকটেরিয়াজনিত রোগ",
+        "প্রোটোজোয়াজনিত রোগ"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 55,
+      "question": "প্রাণিদের DNA ভাইরাসজনিত রোগের অন্তর্ভুক্ত কোনটি?",
+      "options": [
+        "হার্পিস",
+        "মাম্পস",
+        "জলাতঙ্ক",
+        "পোলিও"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 56,
+      "question": "গুটি বসন্ত (Smallpox) কোন ধরনের ভাইরাসজনিত রোগ?",
+      "options": [
+        "DNA ভাইরাসজনিত রোগ",
+        "RNA ভাইরাসজনিত রোগ",
+        "ব্যাকটেরিয়াজনিত রোগ",
+        "ছত্রাকজনিত রোগ"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 57,
+      "question": "হিউম্যান প্যাপিলোমা (Human Papillomavirus) কোন শ্রেণির ভাইরাসজনিত রোগ?",
+      "options": [
+        "DNA ভাইরাসজনিত রোগ",
+        "RNA ভাইরাসজনিত রোগ",
+        "উদ্ভিদের ভাইরাসজনিত রোগ",
+        "প্রোটোজোয়াজনিত রোগ"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 58,
+      "question": "পাতার মোজাইক ভাইরাস কীভাবে ছড়ায়?",
+      "options": [
+        "মাইটের মাধ্যমে",
+        "মশার মাধ্যমে",
+        "দূষিত পানির মাধ্যমে",
+        "বাতাসের মাধ্যমে"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 59,
+      "question": "জলাতঙ্ক রোগের রোগসৃষ্টিকারী ভাইরাসের নাম কী?",
+      "options": [
+        "Rabis Virus",
+        "Flavivirus",
+        "Ebolavirus",
+        "Nipah Virus"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 60,
+      "question": "এইডস (AIDS) রোগের জন্য দায়ী ভাইরাস কোনটি?",
+      "options": [
+        "HIV Virus",
+        "Poliomyelitis",
+        "Zika Virus",
+        "Mumps Virus"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 61,
+      "question": "ডেঙ্গু জ্বর সৃষ্টিকারী ভাইরাসের নাম কী?",
+      "options": [
+        "Flavivirus",
+        "Rabis Virus",
+        "Rubeola Virus",
+        "Influenza Virus"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 62,
+      "question": "জিকা জ্বর সৃষ্টিকারী ভাইরাস কোনটি?",
+      "options": [
+        "Zika Virus",
+        "Ebolavirus",
+        "Nipah Virus",
+        "HIV Virus"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 63,
+      "question": "ইবোলা রোগসৃষ্টিকারী ভাইরাস কোনটি?",
+      "options": [
+        "Ebolavirus",
+        "Flavivirus",
+        "Zika Virus",
+        "Rubeola Virus"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 64,
+      "question": "নিপাহ রোগ সৃষ্টিকারী ভাইরাস কোনটি?",
+      "options": [
+        "Nipah Virus",
+        "Rabis Virus",
+        "HIV Virus",
+        "Poliomyelitis"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 65,
+      "question": "বার্ড ফ্লু রোগসৃষ্টিকারী ভাইরাস কোনটি?",
+      "options": [
+        "H_5N_1",
+        "H_1N_1",
+        "Flavivirus",
+        "Zika Virus"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 66,
+      "question": "সোয়াইন ফ্লু রোগসৃষ্টিকারী ভাইরাস কোনটি?",
+      "options": [
+        "H_1N_1",
+        "H_5N_1",
+        "Nipah Virus",
+        "Ebolavirus"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 67,
+      "question": "মাম্পস রোগসৃষ্টিকারী ভাইরাস কোনটি?",
+      "options": [
+        "Mumps Virus",
+        "Rubeola Virus",
+        "Influenza Virus",
+        "Rabies Virus"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 68,
+      "question": "ইনফ্লুয়েঞ্জা (Flu) রোগসৃষ্টিকারী ভাইরাস কোনটি?",
+      "options": [
+        "Influenza Virus",
+        "Mumps Virus",
+        "Flavivirus",
+        "HIV Virus"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 69,
+      "question": "মুরগির রানীক্ষেত (নিউক্যাসল) রোগের কারণ কোন ভাইরাস?",
+      "options": [
+        "Newcastle disease virus (NDV)",
+        "Variola Virus",
+        "Herpes Virus",
+        "Zika Virus"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    },
+    {
+      "id": 70,
+      "question": "জলবসন্ত (Chicken pox) ও জন্ডিস (Jaundice) কোন রোগের তালিকায় স্থান পেয়েছে?",
+      "options": [
+        "RNA ভাইরাসজনিত রোগের ছকে",
+        "উদ্ভিদের ভাইরাসজনিত রোগের ছকে",
+        "ব্যাকটেরিয়াজনিত রোগের ছকে",
+        "ভিরয়েডজনিত রোগের ছকে"
+      ],
+      "correctIndex": 0,
+      "explanation": ""
+    }
+  ]
+}
+
