@@ -1,0 +1,297 @@
+{
+  "subject": " General Science",
+  "chapter": "ব্যাকটেরিয়াঘটিত রোগ",
+  "negativeMark": 0.5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "নিউমোনিয়া রোগ সৃষ্টিকারী ব্যাকটেরিয়ার নাম কী?",
+      "options": [
+        "Diplococcus pneumoniae",
+        "Corynebacterium diptheriae",
+        "Bordetella pertussis",
+        "Neisseria meningitides"
+      ],
+      "correctIndex": 0,
+      "explanation": "মানবদেহে নিউমোনিয়া রোগ সৃষ্টিকারী ব্যাকটেরিয়া হলো Diplococcus pneumoniae।"
+    },
+    {
+      "id": 2,
+      "question": "ডিপথেরিয়া রোগ কোন ব্যাকটেরিয়ার কারণে হয়?",
+      "options": [
+        "Diplococcus pneumoniae",
+        "Corynebacterium diptheriae",
+        "Vibrio cholerae",
+        "Clostridium tetani"
+      ],
+      "correctIndex": 1,
+      "explanation": "ডিপথেরিয়া রোগ সৃষ্টিকারী ব্যাকটেরিয়া হলো Corynebacterium diptheriae।"
+    },
+    {
+      "id": 3,
+      "question": "হুপিংকাশি রোগ সৃষ্টিকারী ব্যাকটেরিয়ার নাম কী?",
+      "options": [
+        "Bordetella pertussis",
+        "Neisseria meningitides",
+        "Salmonella typhi",
+        "Yersinia pestis"
+      ],
+      "correctIndex": 0,
+      "explanation": "হুপিংকাশি রোগ সৃষ্টিকারী ব্যাকটেরিয়া হলো Bordetella pertussis।"
+    },
+    {
+      "id": 4,
+      "question": "মেনিনজাইটিস রোগ কোন ব্যাকটেরিয়ার আক্রমণে হয়?",
+      "options": [
+        "Neisseria gonorrhoeae",
+        "Neisseria meningitides",
+        "Mycobacterium tuberculosis",
+        "Bacillus anthracis"
+      ],
+      "correctIndex": 1,
+      "explanation": "মেনিনজাইটিস রোগ সৃষ্টিকারী ব্যাকটেরিয়া হলো Neisseria meningitides।"
+    },
+    {
+      "id": 5,
+      "question": "যক্ষ্মা (TB) রোগ সৃষ্টিকারী ব্যাকটেরিয়ার নাম কী?",
+      "options": [
+        "Mycobacterium leprae",
+        "Mycobacterium tuberculosis",
+        "Treponema pallidum",
+        "Shigella dysenteriae"
+      ],
+      "correctIndex": 1,
+      "explanation": "যক্ষ্মা রোগ সৃষ্টিকারী ব্যাকটেরিয়ার নাম Mycobacterium tuberculosis।"
+    },
+    {
+      "id": 6,
+      "question": "কলেরা রোগ কোন ব্যাকটেরিয়ার মাধ্যমে সৃষ্টি হয়?",
+      "options": [
+        "Vibrio cholerae",
+        "Salmonella typhi",
+        "Shigella dysenteriae",
+        "Clostridium botulinum"
+      ],
+      "correctIndex": 0,
+      "explanation": "কলেরা রোগ সৃষ্টিকারী ব্যাকটেরিয়া হলো Vibrio cholerae।"
+    },
+    {
+      "id": 7,
+      "question": "গনোরিয়া রোগ সৃষ্টিকারী ব্যাকটেরিয়ার নাম কী?",
+      "options": [
+        "Treponema pallidum",
+        "Neisseria gonorrhoeae",
+        "Neisseria meningitides",
+        "Bordetella pertussis"
+      ],
+      "correctIndex": 1,
+      "explanation": "গনোরিয়া রোগ সৃষ্টিকারী ব্যাকটেরিয়ার নাম Neisseria gonorrhoeae।"
+    },
+    {
+      "id": 8,
+      "question": "সিফিলিস রোগ কোন ব্যাকটেরিয়ার কারণে হয়?",
+      "options": [
+        "Treponema pallidum",
+        "Neisseria gonorrhoeae",
+        "Yersinia pestis",
+        "Clostridium tetani"
+      ],
+      "correctIndex": 0,
+      "explanation": "সিফিলিস রোগ সৃষ্টিকারী ব্যাকটেরিয়া হলো Treponema pallidum।"
+    },
+    {
+      "id": 9,
+      "question": "টাইফয়েড জ্বর সৃষ্টিকারী ব্যাকটেরিয়ার নাম কী?",
+      "options": [
+        "Salmonella paratyphi",
+        "Salmonella typhi",
+        "Shigella dysenteriae",
+        "Vibrio cholerae"
+      ],
+      "correctIndex": 1,
+      "explanation": "টাইফয়েড রোগ সৃষ্টিকারী ব্যাকটেরিয়া হলো Salmonella typhi।"
+    },
+    {
+      "id": 10,
+      "question": "প্যারাটাইফয়েড রোগ কোন ব্যাকটেরিয়ার কারণে ঘটে?",
+      "options": [
+        "Salmonella typhi",
+        "Salmonella paratyphi",
+        "Diplococcus pneumoniae",
+        "Bacillus anthracis"
+      ],
+      "correctIndex": 1,
+      "explanation": "প্যারাটাইফয়েড রোগ সৃষ্টিকারী ব্যাকটেরিয়ার নাম Salmonella paratyphi।"
+    },
+    {
+      "id": 11,
+      "question": "রক্ত আমাশয় এবং সাধারণ আমাশয় সৃষ্টিকারী ব্যাকটেরিয়া কোনটি?",
+      "options": [
+        "Vibrio cholerae",
+        "Shigella dysenteriae",
+        "Salmonella typhi",
+        "Clostridium botulinum"
+      ],
+      "correctIndex": 1,
+      "explanation": "ছক অনুযায়ী রক্ত আমাশয় ও আমাশয় উভয় রোগ সৃষ্টিকারী ব্যাকটেরিয়া হলো Shigella dysenteriae।"
+    },
+    {
+      "id": 12,
+      "question": "কুষ্ঠ বা লেপ্রোসি রোগ সৃষ্টিকারী ব্যাকটেরিয়ার নাম কী?",
+      "options": [
+        "Mycobacterium tuberculosis",
+        "Mycobacterium leprae",
+        "Treponema pallidum",
+        "Corynebacterium diptheriae"
+      ],
+      "correctIndex": 1,
+      "explanation": "কুষ্ঠ/লেপ্রোসি রোগ সৃষ্টিকারী ব্যাকটেরিয়া হলো Mycobacterium leprae।"
+    },
+    {
+      "id": 13,
+      "question": "ধনুষ্টংকার বা টিটেনাস রোগ কোন ব্যাকটেরিয়ার কারণে হয়?",
+      "options": [
+        "Clostridium botulinum",
+        "Clostridium tetani",
+        "Bacillus anthracis",
+        "Yersinia pestis"
+      ],
+      "correctIndex": 1,
+      "explanation": "ধনুষ্টংকার/টিটেনাস রোগ সৃষ্টিকারী ব্যাকটেরিয়া হলো Clostridium tetani।"
+    },
+    {
+      "id": 14,
+      "question": "প্লেগ রোগ সৃষ্টিকারী ব্যাকটেরিয়ার নাম কী?",
+      "options": [
+        "Yersinia pestis",
+        "Bacillus anthracis",
+        "Bordetella pertussis",
+        "Neisseria meningitides"
+      ],
+      "correctIndex": 0,
+      "explanation": "প্লেগ রোগ সৃষ্টিকারী ব্যাকটেরিয়া হলো Yersinia pestis।"
+    },
+    {
+      "id": 15,
+      "question": "এনথ্রাক্স রোগ কোন ব্যাকটেরিয়ার আক্রমণে হয়?",
+      "options": [
+        "Yersinia pestis",
+        "Bacillus anthracis",
+        "Clostridium tetani",
+        "Mycobacterium leprae"
+      ],
+      "correctIndex": 1,
+      "explanation": "এনথ্রাক্স রোগ সৃষ্টিকারী ব্যাকটেরিয়া হলো Bacillus anthracis।"
+    },
+    {
+      "id": 16,
+      "question": " শর্টকাট টেকনিক অনুযায়ী 'ধোনি' দ্বারা কোন দুটি রোগকে বোঝানো হয়েছে?",
+      "options": [
+        "ধনুষ্টংকার ও নিউমোনিয়া",
+        "ধনুষ্টংকার ও ডিপথেরিয়া",
+        "নিউমোনিয়া ও যক্ষ্মা",
+        "আমাশয় ও এনথ্রাক্স"
+      ],
+      "correctIndex": 0,
+      "explanation": "শর্টকাট ছক অনুযায়ী 'ধনি' = ধনুষ্টংকার (ধ) এবং নিউমোনিয়া (নি)।"
+    },
+    
+    {
+      "id": 18,
+      "question": "'গোদি' সংকেত দ্বারা ব্যাকটেরিয়াজনিত কোন দুটি রোগকে মনে রাখা হয়?",
+      "options": [
+        "গনোরিয়া ও ডিপথেরিয়া",
+        "গনোরিয়া ও টিটেনাস",
+        "ডিপথেরিয়া ও যক্ষ্মা",
+        "কলেরা ও টাইফয়েড"
+      ],
+      "correctIndex": 0,
+      "explanation": "শর্টকাট ছক অনুযায়ী 'গোডি' = গনোরিয়া (গো) এবং ডিপথেরিয়া (ডি)।"
+    },
+    {
+      "id": 19,
+      "question": "'কাটা' শর্টকাট টেকনিকের অন্তর্ভুক্ত রোগ কোনগুলো?",
+      "options": [
+        "কলেরা, কাশি (হুপিং), কুষ্ঠ ও টাইফয়েড",
+        "কলেরা, আমাশয় ও টিটেনাস",
+        "কুষ্ঠ, প্লেগ ও টাইফয়েড",
+        "কাশি, যক্ষ্মা ও নিউমোনিয়া"
+      ],
+      "correctIndex": 0,
+      "explanation": "'কাটা' সংকেতে 'ক' দ্বারা কলেরা, কাশি (হুপিং), কুষ্ঠ এবং 'ট' দ্বারা টাইফয়েড বোঝানো হয়েছে।"
+    },
+    {
+      "id": 20,
+      "question": "নিচের কোন রোগটি ভেড়ার দেহে ব্যাকটেরিয়ার মাধ্যমে ছড়ায়?",
+      "options": [
+        "যক্ষ্মা",
+        "এনথ্রাক্স",
+        "প্লেগ",
+        "কলেরা"
+      ],
+      "correctIndex": 1,
+      "explanation": "পাঠ্য অনুযায়ী গরু-মহিষের যক্ষ্মা, ভেড়ার এনথ্রাক্স, ইঁদুরের প্লেগ এবং হাঁস-মুরগির কলেরা রোগ ব্যাকটেরিয়ার মাধ্যমে ছড়ায়।"
+    },
+    {
+      "id": 21,
+      "question": "ইঁদুরের প্লেগ এবং হাঁস-মুরগির কলেরা কিসের মাধ্যমে ছড়ায়?",
+      "options": [
+        "ভাইরাস",
+        "ব্যাকটেরিয়া",
+        "ছত্রাক",
+        "প্রোটোজোয়া"
+      ],
+      "correctIndex": 1,
+      "explanation": "ইঁদুরের প্লেগ ও হাঁস-মুরগির কলেরা ব্যাকটেরিয়ার মাধ্যমে ছড়ায়।"
+    },
+    {
+      "id": 22,
+      "question": "কোন ব্যাকটেরিয়া সংরক্ষিত খাদ্যদ্রব্যে বিষক্রিয়া ঘটায়?",
+      "options": [
+        "Clostridium tetani",
+        "Clostridium botulinum",
+        "Vibrio cholerae",
+        "Salmonella typhi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Clostridium botulinum টাটকা ও সংরক্ষিত খাদ্যদ্রব্যের পচন ঘটায় এবং খাদ্যে বিষক্রিয়া ঘটায়।"
+    },
+    {
+      "id": 23,
+      "question": "ক্ষতিকারক জীবাণুকে যুদ্ধে ব্যবহার করার প্রক্রিয়াকে কী বলে?",
+      "options": [
+        "বায়োটেকনোলজি",
+        "বায়োটেরোরিজম",
+        "বায়োরিমিডিয়েশন",
+        "বায়োইঞ্জিনিয়ারিং"
+      ],
+      "correctIndex": 1,
+      "explanation": "ক্ষতিকারক জীবাণুকে যুদ্ধে ব্যবহার করা হয়, যাকে বায়োটেরোরিজম (Bioterrorism) বলে।"
+    },
+    {
+      "id": 24,
+      "question": "ব্যাকটেরিয়ার অপকারিতা হিসেবে নিচের কোনটি ঘটে থাকে?",
+      "options": [
+        "পানি দূষিত করে এবং মাটির উর্বরতা বিনষ্ট করে",
+        "শুধুমাত্র মানুষের রোগ সৃষ্টি করে",
+        "আসবাবপত্রের স্থায়িত্ব বৃদ্ধি করে",
+        "খাদ্যদ্রব্য দীর্ঘদিন সংরক্ষণে সাহায্য করে"
+      ],
+      "correctIndex": 0,
+      "explanation": "ব্যাকটেরিয়া পানি দূষিত করে, মাটির উর্বরতা বিনষ্ট করে এবং কাপড়-চোপড় ও কাঠের আসবাবপত্রের ক্ষতি সাধন করে।"
+    },
+    {
+      "id": 25,
+      "question": "গরু-মহিষের কোন রোগটি ব্যাকটেরিয়ার মাধ্যমে ছড়ায়?",
+      "options": [
+        "প্লেগ",
+        "যক্ষ্মা",
+        "কলেরা",
+        "সিফিলিস"
+      ],
+      "correctIndex": 1,
+      "explanation": "গরু-মহিষের যক্ষ্মা রোগ ব্যাকটেরিয়ার মাধ্যমে ছড়ায়।"
+    }
+  ]
+}
+
