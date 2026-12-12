@@ -1,0 +1,848 @@
+{
+  "subject": "সাধারণ বিজ্ঞান",
+  "chapter": "ভিটামিন (Vitamin)",
+  "negativeMark": 0.5,
+  "questions": [
+    {
+      "id": 1,
+      "question": "ভিটামিনকে কী বলা হয় যা এনজাইমের সাথে কো-এনজাইম হিসেবে কাজ করে?",
+      "options": [
+        "জৈব অনুঘটক",
+        "জৈব প্রভাবক",
+        "অজৈব লবণ",
+        "হরমোন"
+      ],
+      "correctIndex": 1,
+      "explanation": "ভিটামিনকে জৈব প্রভাবক বলা হয় যা এনজাইমের সাথে কো-এনজাইম হিসেবে কাজ করে[span_0](start_span)[span_0](end_span)।"
+    },
+    {
+      "id": 2,
+      "question": "কাকে ভিটামিনের আবিষ্কারক বলা হয়?",
+      "options": [
+        "আলেকজান্ডার ফ্লেমিং",
+        "পোল্যান্ডের বিজ্ঞানী কাসিমির ফাঙ্ক",
+        "লুই পাস্তুর",
+        "রবার্ট হুক"
+      ],
+      "correctIndex": 1,
+      "explanation": "পোল্যান্ডের বিজ্ঞানী কাসিমির ফাঙ্ককে ভিটামিনের আবিষ্কারক বলা হয়[span_1](start_span)[span_1](end_span)।"
+    },
+    {
+      "id": 3,
+      "question": "এখন পর্যন্ত কয়টি ভিটামিন আবিষ্কৃত হয়েছে?",
+      "options": [
+        "৪ টি",
+        "৬ টি",
+        "৮ টি",
+        "১০ টি"
+      ],
+      "correctIndex": 1,
+      "explanation": "এখন পর্যন্ত ৬ টি ভিটামিন আবিষ্কৃত হয়েছে[span_2](start_span)[span_2](end_span)।"
+    },
+    {
+      "id": 4,
+      "question": "ভিটামিন B কমপ্লেক্স-এর ৮ টিকে আলাদা ধরলে মোট কতটি ভিটামিন হয়?",
+      "options": [
+        "১২ টি",
+        "১৩ টি",
+        "১৫ টি",
+        "৬ টি"
+      ],
+      "correctIndex": 1,
+      "explanation": "ভিটামিন B কমপ্লেক্সের ৮টিকে আলাদা ধরলে মোট ১৩টি ভিটামিন হয় (Vit-A, Vit-B Complex, Vit-C, Vit-D, Vit-E এবং Vit-K)[span_3](start_span)[span_3](end_span)।"
+    },
+    {
+      "id": 5,
+      "question": "নিচের কোনটিতে ভিটামিন সি অনুপস্থিত?",
+      "options": [
+        "আমলকী",
+        "পেয়ারা",
+        "ডিমে",
+        "কাঁচা মরিচ"
+      ],
+      "correctIndex": 2,
+      "explanation": "ডিমে ভিটামিন সি অনুপস্থিত (ডিম ও দুধে ভিটামিন-C নেই)[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span)।"
+    },
+    {
+      "id": 6,
+      "question": "ভিটামিনের প্রধান কাজের মধ্যে নিচের কোনটি সঠিক?",
+      "options": [
+        "পুষ্টি এবং বৃদ্ধিতে সহায়তা করা এবং রোগ প্রতিরোধ শক্তি বাড়ানো",
+        "রক্তে অক্সিজেন পরিবহন করা",
+        "দেহের তাপমাত্রা শূন্যে নামানো",
+        "শুধুমাত্র চর্বি জমা করা"
+      ],
+      "correctIndex": 0,
+      "explanation": "ভিটামিনের কাজ হলো পুষ্টি এবং বৃদ্ধিতে সহায়তা করা এবং রোগ প্রতিরোধ শক্তি বাড়ানো[span_6](start_span)[span_6](end_span)।"
+    },
+    {
+      "id": 7,
+      "question": "দ্রবণীয়তা অনুযায়ী ভিটামিন কয় শ্রেণিতে বিভক্ত?",
+      "options": [
+        "২ শ্রেণিতে",
+        "৩ শ্রেণিতে",
+        "৪ শ্রেণিতে",
+        "৫ শ্রেণিতে"
+      ],
+      "correctIndex": 0,
+      "explanation": "ভিটামিন ২ শ্রেণিতে বিভক্ত: স্নেহ/চর্বিতে দ্রবণীয় ভিটামিন এবং পানিতে দ্রবণীয় ভিটামিন[span_7](start_span)[span_7](end_span)।"
+    },
+    {
+      "id": 8,
+      "question": "নিচের কোনটি চর্বিতে দ্রবণীয় ভিটামিন?",
+      "options": [
+        "Vit-B Complex",
+        "Vit-C",
+        "Vit-A",
+        "কোনোটিই নয়"
+      ],
+      "correctIndex": 2,
+      "explanation": "স্নেহ/চর্বিতে দ্রবণীয় ভিটামিন হলো Vit-A, Vit-D, Vit-E এবং Vit-K[span_8](start_span)[span_8](end_span)।"
+    },
+    {
+      "id": 9,
+      "question": "নিচের কোনটি পানিতে দ্রবণীয় ভিটামিন?",
+      "options": [
+        "Vit-A",
+        "Vit-D",
+        "Vit-E",
+        "Vit-B Complex"
+      ],
+      "correctIndex": 3,
+      "explanation": "পানিতে দ্রবণীয় ভিটামিন হলো Vit-B Complex এবং Vit-C[span_9](start_span)[span_9](end_span)।"
+    },
+    {
+      "id": 10,
+      "question": "চর্বিতে দ্রবণীয় ভিটামিন মনে রাখার শর্টকাট কোনটি?",
+      "options": [
+        "BC",
+        "ADEK",
+        "ABCD",
+        "KLMN"
+      ],
+      "correctIndex": 1,
+      "explanation": "চর্বিতে দ্রবণীয় ভিটামিনের শর্টকাট হলো ADEK (Vit-A, Vit-D, Vit-E, Vit-K)[span_10](start_span)[span_10](end_span)।"
+    },
+    {
+      "id": 11,
+      "question": "Vitamin A-এর রাসায়নিক নাম কী?",
+      "options": [
+        "থায়ামিন",
+        "বিটা কেরোটিন বা রেটিনল",
+        "রিবোফ্লাভিন",
+        "নিয়াসিন"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vitamin A-এর রাসায়নিক নাম বিটা কেরোটিন বা রেটিনল[span_11](start_span)[span_11](end_span)।"
+    },
+    {
+      "id": 12,
+      "question": "Vitamin A-এর অভাবে নিচের কোন রোগটি হয়?",
+      "options": [
+        "বেরিবেরি",
+        "রাতকানা রোগ",
+        "স্কার্ভি",
+        "রিকেটস"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vitamin A-এর অভাবে রাতকানা রোগ ও জেরোপথ্যালমিয়া (চোখের রোগ) হয়[span_12](start_span)[span_12](end_span)।"
+    },
+    {
+      "id": 13,
+      "question": "জেরোপথ্যালমিয়া কোন ভিটামিনের অভাবে হয়?",
+      "options": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin A-এর অভাবে জেরোপথ্যালমিয়া (চোখের রোগ) হয়[span_13](start_span)[span_13](end_span)।"
+    },
+    {
+      "id": 14,
+      "question": "নিচের কোনটিতে Vitamin A বেশি থাকে?",
+      "options": [
+        "পাকা আম, পাকা পেঁপে ও গাজর",
+        "আমলকী, লেবু, কমলালেবু",
+        "অঙ্কুরিত ছোলা, লেটুস পাতা",
+        "ভোজ্যতেল, তুলাবীজের তেল"
+      ],
+      "correctIndex": 0,
+      "explanation": "পাকা আম, পাকা পেঁপে ও গাজরে Vitamin-A বেশি থাকে[span_14](start_span)[span_14](end_span)।"
+    },
+    {
+      "id": 15,
+      "question": "Vitamin B₁-এর রাসায়নিক নাম কী?",
+      "options": [
+        "রিবোফ্লাভিন",
+        "থায়ামিন",
+        "নিয়াসিন",
+        "বায়োটিন"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vitamin B₁-এর রাসায়নিক নাম থায়ামিন[span_15](start_span)[span_15](end_span)।"
+    },
+    {
+      "id": 16,
+      "question": "Vitamin B₁-এর অভাবে কোন রোগটি হয়?",
+      "options": [
+        "পেলেগ্রা",
+        "বেরিবেরি",
+        "স্কার্ভি",
+        "একজিমা"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vitamin B₁-এর অভাবে বেরিবেরি রোগ হয়[span_16](start_span)[span_16](end_span)।"
+    },
+    {
+      "id": 17,
+      "question": "ঢেঁকিছাঁটা চাল, আটা ও ডাল কোন ভিটামিনের উৎস?",
+      "options": [
+        "Vitamin B₁",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "correctIndex": 0,
+      "explanation": "ঢেঁকিছাঁটা চাল, আটা, ডাল, তেলবীজ, বাদাম ইত্যাদি Vitamin B₁-এর উৎস[span_17](start_span)[span_17](end_span)।"
+    },
+    {
+      "id": 18,
+      "question": "Vitamin B₂-এর রাসায়নিক নাম কী?",
+      "options": [
+        "থায়ামিন",
+        "রিবোফ্লাভিন",
+        "পাইরিডক্সিন",
+        "ফলিক এসিড"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vitamin B₂-এর রাসায়নিক নাম রিবোফ্লাভিন[span_18](start_span)[span_18](end_span)।"
+    },
+    {
+      "id": 19,
+      "question": "ফটোফোবিয়া (আলোকভীতি) ও ঠোঁটের কোণায় ঘা কোন ভিটামিনের অভাবে হয়?",
+      "options": [
+        "Vitamin B₂",
+        "Vitamin A",
+        "Vitamin E",
+        "Vitamin K"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin B₂-এর অভাবে ঠোঁটের কোণায় ও মুখের চারদিকে ঘা এবং ফটোফোবিয়া (আলোকভীতি) হয়[span_19](start_span)[span_19](end_span)।"
+    },
+    {
+      "id": 20,
+      "question": "Vitamin B₃-এর রাসায়নিক নাম কী?",
+      "options": [
+        "বায়োটিন",
+        "নিয়াসিন",
+        "থায়ামিন",
+        "রিবোফ্লাভিন"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vitamin B₃-এর রাসায়নিক নাম নিয়াসিন[span_20](start_span)[span_20](end_span)।"
+    },
+    {
+      "id": 21,
+      "question": "পেলেগ্রা রোগ হয় কোন ভিটামিনের অভাবে?",
+      "options": [
+        "Vitamin B₃",
+        "Vitamin B₁",
+        "Vitamin C",
+        "Vitamin D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin B₃-এর অভাবে পেলেগ্রা রোগ হয়[span_21](start_span)[span_21](end_span)।"
+    },
+    {
+      "id": 22,
+      "question": "মাছ, মাংস, সবজি ও মাশরুম কোন ভিটামিনের উৎস হিসেবে সারণিতে উল্লেখ আছে?",
+      "options": [
+        "Vitamin B₃",
+        "Vitamin K",
+        "Vitamin D",
+        "Vitamin C"
+      ],
+      "correctIndex": 0,
+      "explanation": "সারণি অনুযায়ী মাছ, মাংস, সবজি ও মাশরুম Vitamin B₃-এর উৎস[span_22](start_span)[span_22](end_span)।"
+    },
+    {
+      "id": 23,
+      "question": "Vitamin B₅-এর রাসায়নিক নাম কী?",
+      "options": [
+        "প্যানটোথেনিক এসিড",
+        "পাইরিডক্সিন",
+        "ফলিক এসিড",
+        "বায়োটিন"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin B₅-এর রাসায়নিক নাম প্যানটোথেনিক এসিড[span_23](start_span)[span_23](end_span)।"
+    },
+    {
+      "id": 24,
+      "question": "প্যারাসথেসিয়া কোন ভিটামিনের অভাবে হয়?",
+      "options": [
+        "Vitamin B₅",
+        "Vitamin B₁",
+        "Vitamin A",
+        "Vitamin E"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin B₅-এর অভাবে প্যারাসথেসিয়া হয়[span_24](start_span)[span_24](end_span)।"
+    },
+    {
+      "id": 25,
+      "question": "Vitamin B₆-এর রাসায়নিক নাম কী?",
+      "options": [
+        "থায়ামিন",
+        "পাইরিডক্সিন",
+        "নিয়াসিন",
+        "সায়ানো কোবালামিন"
+      ],
+      "correctIndex": 1,
+      "explanation": "Vitamin B₆-এর রাসায়নিক নাম পাইরিডক্সিন[span_25](start_span)[span_25](end_span)।"
+    },
+    {
+      "id": 26,
+      "question": "Vitamin B₆-এর অভাবে নিচের কোনটি হয়?",
+      "options": [
+        "রক্তশূন্যতা",
+        "স্কার্ভি",
+        "রিকেটস",
+        "বেরিবেরি"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin B₆-এর অভাবে রক্তশূন্যতা হয়[span_26](start_span)[span_26](end_span)।"
+    },
+    {
+      "id": 27,
+      "question": "Vitamin B₇-এর রাসায়নিক নাম কী?",
+      "options": [
+        "বায়োটিন",
+        "ফলিক এসিড",
+        "রিবোফ্লাভিন",
+        "প্যানটোথেনিক এসিড"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin B₇-এর রাসায়নিক নাম বায়োটিন[span_27](start_span)[span_27](end_span)।"
+    },
+    {
+      "id": 28,
+      "question": "একজিমা ও চর্মরোগ হয় কোন ভিটামিনের অভাবে?",
+      "options": [
+        "Vitamin B₇",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin B₁"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin B₇-এর অভাবে একজিমা ও চর্মরোগ হয়[span_28](start_span)[span_28](end_span)।"
+    },
+    {
+      "id": 29,
+      "question": "ডিমের কুসুম, যকৃৎ ও চীনাবাদাম কোন ভিটামিনের উৎস?",
+      "options": [
+        "Vitamin B₇",
+        "Vitamin C",
+        "Vitamin B₁",
+        "Vitamin K"
+      ],
+      "correctIndex": 0,
+      "explanation": "ডিমের কুসুম, যকৃৎ ও চীনাবাদাম Vitamin B₇-এর উৎস[span_29](start_span)[span_29](end_span)।"
+    },
+    {
+      "id": 30,
+      "question": "Vitamin B₉-এর রাসায়নিক নাম কী?",
+      "options": [
+        "ফলিক এসিড",
+        "বায়োটিন",
+        "নিয়াসিন",
+        "পাইরিডক্সিন"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin B₉-এর রাসায়নিক নাম ফলিক এসিড[span_30](start_span)[span_30](end_span)।"
+    },
+    {
+      "id": 31,
+      "question": "সবুজ শাকসবজি, রুটি ও যকৃৎ কোন ভিটামিনের উৎস?",
+      "options": [
+        "Vitamin B₉",
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin E"
+      ],
+      "correctIndex": 0,
+      "explanation": "সবুজ শাকসবজি, রুটি ও যকৃৎ Vitamin B₉-এর উৎস[span_31](start_span)[span_31](end_span)।"
+    },
+    {
+      "id": 32,
+      "question": "Vitamin B₁₂-এর রাসায়নিক নাম কী?",
+      "options": [
+        "সায়ানো কোবালামিন",
+        "প্যানটোথেনিক এসিড",
+        "রিবোফ্লাভিন",
+        "এসকরবিক এসিড"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin B₁₂-এর রাসায়নিক নাম সায়ানো কোবালামিন[span_32](start_span)[span_32](end_span)।"
+    },
+    {
+      "id": 33,
+      "question": "Vitamin B₁₂-এর অভাবে কোন রোগটি দেখা দেয়?",
+      "options": [
+        "রক্তশূন্যতা",
+        "রাতকানা",
+        "স্কার্ভি",
+        "বেরিবেরি"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin B₁₂-এর অভাবে রক্তশূন্যতা হয়[span_33](start_span)[span_33](end_span)।"
+    },
+    {
+      "id": 34,
+      "question": "যকৃৎ, দুধ, মাছ, মাংস, ডিম, পনির ও বৃক্ক কোন ভিটামিনের উৎস?",
+      "options": [
+        "Vitamin B₁₂",
+        "Vitamin C",
+        "Vitamin E",
+        "Vitamin B₁"
+      ],
+      "correctIndex": 0,
+      "explanation": "যকৃৎ, দুধ, মাছ, মাংস, ডিম, পনির ও বৃক্ক Vitamin B₁₂-এর উৎস[span_34](start_span)[span_34](end_span)।"
+    },
+    {
+      "id": 35,
+      "question": "Vitamin C-এর রাসায়নিক নাম কী?",
+      "options": [
+        "এসকরবিক এসিড",
+        "কোলেকেলসিফেরল",
+        "টোকেফেরলস",
+        "ফাইলোকুইনোন"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin C-এর রাসায়নিক নাম এসকরবিক এসিড[span_35](start_span)[span_35](end_span)।"
+    },
+    {
+      "id": 36,
+      "question": "স্কার্ভি রোগ হয় কোন ভিটামিনের অভাবে?",
+      "options": [
+        "Vitamin C",
+        "Vitamin A",
+        "Vitamin D",
+        "Vitamin K"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin C-এর অভাবে স্কার্ভি রোগ হয়[span_36](start_span)[span_36](end_span)।"
+    },
+    {
+      "id": 37,
+      "question": "সবচেয়ে বেশি Vitamin-C পাওয়া যায় কোনটিতে?",
+      "options": [
+        "পেয়ারায়",
+        "আমলকিতে",
+        "আনারসে",
+        "টমেটোয়"
+      ],
+      "correctIndex": 1,
+      "explanation": "সবচেয়ে বেশি Vit-C পাওয়া যায় আমলকিতে[span_37](start_span)[span_37](end_span)।"
+    },
+    {
+      "id": 38,
+      "question": "Vitamin D-এর রাসায়নিক নাম কী?",
+      "options": [
+        "কোলেকেলসিফেরল",
+        "এসকরবিক এসিড",
+        "টোকেফেরলস",
+        "রেটিনল"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin D-এর রাসায়নিক নাম কোলেকেলসিফেরল[span_38](start_span)[span_38](end_span)।"
+    },
+    {
+      "id": 39,
+      "question": "রিকেটস ও অস্টিওমালাশিয়া কোন ভিটামিনের অভাবে হয়?",
+      "options": [
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin B₁",
+        "Vitamin B₂"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin D-এর অভাবে রিকেটস ও অস্টিওমালাশিয়া হয়[span_39](start_span)[span_39](end_span)।"
+    },
+    {
+      "id": 40,
+      "question": "সূর্যের আলো কোন ভিটামিনের প্রধান উৎস?",
+      "options": [
+        "Vit-A",
+        "Vit-D",
+        "Vit-E",
+        "Vit-K"
+      ],
+      "correctIndex": 1,
+      "explanation": "সূর্যের আলো Vit-D এর প্রধান উৎস[span_40](start_span)[span_40](end_span)।"
+    },
+    {
+      "id": 41,
+      "question": "ডিমের কুসুম, যকৃৎ ও সার্ডিন মাছ কোন ভিটামিনের উৎস?",
+      "options": [
+        "Vitamin D",
+        "Vitamin C",
+        "Vitamin B₃",
+        "Vitamin B₇"
+      ],
+      "correctIndex": 0,
+      "explanation": "ডিমের কুসুম, যকৃৎ ও সার্ডিন মাছ Vitamin D-এর উৎস[span_41](start_span)[span_41](end_span)।"
+    },
+    {
+      "id": 42,
+      "question": "Vitamin E-এর রাসায়নিক নাম কী?",
+      "options": [
+        "টোকেফেরলস",
+        "ফাইলোকুইনোন",
+        "কোলেকেলসিফেরল",
+        "থায়ামিন"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin E-এর রাসায়নিক নাম টোকেফেরলস[span_42](start_span)[span_42](end_span)।"
+    },
+    {
+      "id": 43,
+      "question": "প্রজনন ক্ষমতা হ্রাস ও অকাল গর্ভপাত কোন ভিটামিনের অভাবে হয়?",
+      "options": [
+        "Vitamin E",
+        "Vitamin K",
+        "Vitamin C",
+        "Vitamin B₆"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin E-এর অভাবে প্রজনন ক্ষমতা হ্রাস ও অকাল গর্ভপাত হয়[span_43](start_span)[span_43](end_span)।"
+    },
+    {
+      "id": 44,
+      "question": "সবচেয়ে বেশি Vit-E পাওয়া যায় কোনটিতে?",
+      "options": [
+        "অঙ্কুরোদগম ছোলাতে",
+        "আমলকিতে",
+        "গাজরে",
+        "পালংশাকে"
+      ],
+      "correctIndex": 0,
+      "explanation": "সবচেয়ে বেশি Vit-E পাওয়া যায় অঙ্কুরোদগম ছোলাতে[span_44](start_span)[span_44](end_span)।"
+    },
+    {
+      "id": 45,
+      "question": "ভোজ্যতেল, শস্য দানার তেল, তুলাবীজের তেল ও লেটুস পাতা কোন ভিটামিনের উৎস?",
+      "options": [
+        "Vitamin E",
+        "Vitamin B₁₂",
+        "Vitamin C",
+        "Vitamin B₂"
+      ],
+      "correctIndex": 0,
+      "explanation": "ভোজ্যতেল, শস্য দানার তেল, তুলাবীজের তেল, অঙ্কুরিত ছোলা ও লেটুস পাতা Vitamin E-এর উৎস[span_45](start_span)[span_45](end_span)।"
+    },
+    {
+      "id": 46,
+      "question": "Vitamin K-এর রাসায়নিক নাম কী?",
+      "options": [
+        "ফাইলোকুইনোন",
+        "টোকেফেরলস",
+        "বায়োটিন",
+        "ফলিক এসিড"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin K-এর রাসায়নিক নাম ফাইলোকুইনোন[span_46](start_span)[span_46](end_span)।"
+    },
+    {
+      "id": 47,
+      "question": "রক্তপাত বন্ধ না হওয়া কোন ভিটামিনের অভাবে ঘটে?",
+      "options": [
+        "Vitamin K",
+        "Vitamin A",
+        "Vitamin B₁",
+        "Vitamin C"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin K-এর অভাবে রক্তপাত বন্ধ না হওয়া দেখা দেয়[span_47](start_span)[span_47](end_span)।"
+    },
+    {
+      "id": 48,
+      "question": "ডিমের কুসুম, সবজি ও পালংশাক কোন ভিটামিনের উৎস?",
+      "options": [
+        "Vitamin K",
+        "Vitamin B₁",
+        "Vitamin B₅",
+        "Vitamin B₉"
+      ],
+      "correctIndex": 0,
+      "explanation": "ডিমের কুসুম, সবজি ও পালংশাক Vitamin K-এর উৎস[span_48](start_span)[span_48](end_span)।"
+    },
+    {
+      "id": 49,
+      "question": "নিচের কোনগুলো অ্যান্টি অক্সিডেন্ট ভিটামিন?",
+      "options": [
+        "Vit- A, C ও E",
+        "Vit- B, D ও K",
+        "Vit- A, B ও D",
+        "Vit- C, D ও K"
+      ],
+      "correctIndex": 0,
+      "explanation": "অ্যান্টি অক্সিডেন্ট ভিটামিন হলো Vit- A, C ও E[span_49](start_span)[span_49](end_span)।"
+    },
+    {
+      "id": 50,
+      "question": "কোন ভিটামিনগুলো যকৃতে জমা থাকে?",
+      "options": [
+        "Vit-A, D, E, K",
+        "Vit-B, C",
+        "শুধুমাত্র Vit-C",
+        "শুধুমাত্র Vit-B₁₂"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vit-A, D, E, K যকৃতে জমা থাকে[span_50](start_span)[span_50](end_span)।"
+    },
+    {
+      "id": 51,
+      "question": "বৃষ্টির পানি/চা/কফিতে কোন ভিটামিন পাওয়া যায় বলে ব্রিফে উল্লেখ আছে?",
+      "options": [
+        "Vit-B complex",
+        "Vit-D",
+        "Vit-K",
+        "Vit-A"
+      ],
+      "correctIndex": 0,
+      "explanation": "বৃষ্টির পানি/চা/কফিতে Vit-B complex পাওয়া যায়[span_51](start_span)[span_51](end_span)।"
+    },
+    {
+      "id": 52,
+      "question": "নিচের কোনটি ভিটামিন C-এর উৎস নয়?",
+      "options": [
+        "আমলকী ও লেবু",
+        "কমলালেবু ও টমেটো",
+        "আনারস ও পেয়ারা",
+        "ডিম ও দুধ"
+      ],
+      "correctIndex": 3,
+      "explanation": "ডিম ও দুধে Vitamin-C নেই; আমলকী, লেবু, কমলালেবু, টমেটো, আনারস, পেয়ারা ইত্যাদি Vitamin C-এর উৎস[span_52](start_span)[span_52](end_span)।"
+    },
+    {
+      "id": 53,
+      "question": "মুলাশাক, লেটুস পাতা, ধনে পাতা ও কাঁচা মরিচ কোন ভিটামিনের উৎসে তালিকাভুক্ত?",
+      "options": [
+        "Vitamin C",
+        "Vitamin D",
+        "Vitamin E",
+        "Vitamin B₁"
+      ],
+      "correctIndex": 0,
+      "explanation": "মুলাশাক, লেটুস পাতা, ধনে পাতা, কাঁচা মরিচ ইত্যাদি Vitamin C-এর উৎস[span_53](start_span)[span_53](end_span)।"
+    },
+    {
+      "id": 54,
+      "question": "নিচের কোন ভিটামিনটির অভাবে 'রক্তশূন্যতা' হতে পারে বলে সারণিতে দেওয়া আছে?",
+      "options": [
+        "Vitamin B₆, B₉ ও B₁₂",
+        "Vitamin A, D ও K",
+        "Vitamin C ও E",
+        "Vitamin B₁ ও B₂"
+      ],
+      "correctIndex": 0,
+      "explanation": "সারণি অনুযায়ী Vitamin B₆, Vitamin B₉ এবং Vitamin B₁₂—এই তিনটির অভাবেই রক্তশূন্যতা হয়[span_54](start_span)[span_54](end_span)।"
+    },
+    {
+      "id": 55,
+      "question": "কোন্ ভিটামিনের অভাবে 'অস্টিওমালাশিয়া' হয়?",
+      "options": [
+        "Vitamin D",
+        "Vitamin A",
+        "Vitamin B₃",
+        "Vitamin B₇"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin D-এর অভাবে রিকেটস ও অস্টিওমালাশিয়া হয়[span_55](start_span)[span_55](end_span)।"
+    },
+    {
+      "id": 56,
+      "question": "নিচের কোন জোড়াটি সঠিক: ভিটামিন — রাসায়নিক নাম?",
+      "options": [
+        "Vitamin B₁ — থায়ামিন",
+        "Vitamin B₂ — নিয়াসিন",
+        "Vitamin B₃ — রিবোফ্লাভিন",
+        "Vitamin C — ফাইলোকুইনোন"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin B₁-এর রাসায়নিক নাম থায়ামিন; B₂ রিবোফ্লাভিন, B₃ নিয়াসিন এবং C এসকরবিক এসিড[span_56](start_span)[span_56](end_span)।"
+    },
+    {
+      "id": 57,
+      "question": "নিচের কোন জোড়াটি সঠিক: ভিটামিন — অভাবজনিত রোগ?",
+      "options": [
+        "Vitamin A — রাতকানা",
+        "Vitamin K — পেলেগ্রা",
+        "Vitamin B₁ — স্কার্ভি",
+        "Vitamin D — বেরিবেরি"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin A-এর অভাবে রাতকানা রোগ হয়[span_57](start_span)[span_57](end_span)।"
+    },
+    {
+      "id": 58,
+      "question": "ডিম, গরুর দুধ, মাখন, ঘি, দই, ছানা ও যকৃৎ কোন ভিটামিনের উৎসে অন্তর্ভুক্ত?",
+      "options": [
+        "Vitamin A",
+        "Vitamin C",
+        "Vitamin B₅",
+        "Vitamin B₆"
+      ],
+      "correctIndex": 0,
+      "explanation": "এগুলো Vitamin A-এর উৎসের তালিকায় উল্লেখ রয়েছে[span_58](start_span)[span_58](end_span)।"
+    },
+    {
+      "id": 59,
+      "question": "কড মাছ, গাজর, মিষ্টি কুমড়া, বাঁধাকপি, ঢেঁড়স ও মটরশুঁটি কোন ভিটামিনের উৎস?",
+      "options": [
+        "Vitamin A",
+        "Vitamin K",
+        "Vitamin E",
+        "Vitamin B₁₂"
+      ],
+      "correctIndex": 0,
+      "explanation": "এগুলো Vitamin A-এর উৎসের তালিকায় রয়েছে[span_59](start_span)[span_59](end_span)।"
+    },
+    {
+      "id": 60,
+      "question": "যকৃৎ, ডিম, দুধ, অঙ্কুরিত বীজ, গাছের কচি ডগা ও সবুজ শাক-সবজি কোন ভিটামিনের উৎস?",
+      "options": [
+        "Vitamin B₂",
+        "Vitamin D",
+        "Vitamin K",
+        "Vitamin C"
+      ],
+      "correctIndex": 0,
+      "explanation": "এগুলো Vitamin B₂-এর উৎসে দেওয়া আছে[span_60](start_span)[span_60](end_span)।"
+    },
+    {
+      "id": 61,
+      "question": "মাংস, যকৃৎ, আটা, ডাল, বাদাম, তেলবীজ ও ছোলা কোন ভিটামিনের উৎসে উল্লেখ আছে?",
+      "options": [
+        "Vitamin B₅",
+        "Vitamin C",
+        "Vitamin A",
+        "Vitamin K"
+      ],
+      "correctIndex": 0,
+      "explanation": "এগুলো Vitamin B₅-এর উৎসের সারণিতে রয়েছে[span_61](start_span)[span_61](end_span)।"
+    },
+    {
+      "id": 62,
+      "question": "চাল, আটা, মাছ, মাংস, শাক-সবজি, ছোলা, কলা, বাদাম ও মাশরুম কোন ভিটামিনের উৎস?",
+      "options": [
+        "Vitamin B₆",
+        "Vitamin D",
+        "Vitamin E",
+        "Vitamin K"
+      ],
+      "correctIndex": 0,
+      "explanation": "এগুলো Vitamin B₆-এর উৎসে উল্লেখ করা হয়েছে[span_62](start_span)[span_62](end_span)।"
+    },
+    {
+      "id": 63,
+      "question": "নিচের কোনটি চর্বিতে দ্রবণীয় ভিটামিন নয়?",
+      "options": [
+        "Vit-A",
+        "Vit-D",
+        "Vit-E",
+        "Vit-C"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vit-C পানিতে দ্রবণীয় ভিটামিন; Vit-A, D, E ও K চর্বিতে দ্রবণীয়[span_63](start_span)[span_63](end_span)।"
+    },
+    {
+      "id": 64,
+      "question": "নিচের কোনটি পানিতে দ্রবণীয় ভিটামিন নয়?",
+      "options": [
+        "Vit-B Complex",
+        "Vit-C",
+        "Vit-D",
+        "কোনোটিই নয়"
+      ],
+      "correctIndex": 2,
+      "explanation": "Vit-D চর্বিতে দ্রবণীয় ভিটামিন; Vit-B Complex ও Vit-C পানিতে দ্রবণীয়[span_64](start_span)[span_64](end_span)।"
+    },
+    {
+      "id": 65,
+      "question": "ভিটামিন B কমপ্লেক্স-এর কয়টি ভিটামিনের কথা বলা হয়েছে?",
+      "options": [
+        "৫ টি",
+        "৬ টি",
+        "৮ টি",
+        "১০ টি"
+      ],
+      "correctIndex": 2,
+      "explanation": "ভিটামিন B কমপ্লেক্সের ৮টিকে আলাদা ধরলে মোট ১৩টি ভিটামিন হয়[span_65](start_span)[span_65](end_span)।"
+    },
+    {
+      "id": 66,
+      "question": "পানিতে দ্রবণীয় ভিটামিনগুলো হলো:",
+      "options": [
+        "Vit-A ও Vit-D",
+        "Vit-E ও Vit-K",
+        "Vit-B Complex ও Vit-C",
+        "Vit-A ও Vit-E"
+      ],
+      "correctIndex": 2,
+      "explanation": "পানিতে দ্রবণীয় ভিটামিন হলো Vit-B Complex ও Vit-C[span_66](start_span)[span_66](end_span)।"
+    },
+    {
+      "id": 67,
+      "question": "কোন ভিটামিনের অভাবে 'বেরিবেরি' হয়?",
+      "options": [
+        "Vitamin B₁",
+        "Vitamin B₂",
+        "Vitamin B₃",
+        "Vitamin B₅"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin B₁ (থায়ামিন)-এর অভাবে বেরিবেরি হয়[span_67](start_span)[span_67](end_span)।"
+    },
+    {
+      "id": 68,
+      "question": "কোন ভিটামিনের অভাবে 'পেলেগ্রা' হয়?",
+      "options": [
+        "Vitamin B₃",
+        "Vitamin B₆",
+        "Vitamin B₇",
+        "Vitamin B₉"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin B₃ (নিয়াসিন)-এর অভাবে পেলেগ্রা হয়[span_68](start_span)[span_68](end_span)।"
+    },
+    {
+      "id": 69,
+      "question": "কোন ভিটামিনের অভাবে 'একজিমা, চর্মরোগ' হয়?",
+      "options": [
+        "Vitamin B₇",
+        "Vitamin B₁",
+        "Vitamin B₁₂",
+        "Vitamin D"
+      ],
+      "correctIndex": 0,
+      "explanation": "Vitamin B₇ (বায়োটিন)-এর অভাবে একজিমা ও চর্মরোগ হয়[span_69](start_span)[span_69](end_span)।"
+    },
+    {
+      "id": 70,
+      "question": "নিচের কোনটি অ্যান্টি অক্সিডেন্ট ভিটামিন নয়?",
+      "options": [
+        "Vit-A",
+        "Vit-C",
+        "Vit-E",
+        "Vit-K"
+      ],
+      "correctIndex": 3,
+      "explanation": "অ্যান্টি অক্সিডেন্ট ভিটামিন হলো Vit- A, C ও E[span_70](start_span)[span_70](end_span)।"
+    }
+  ]
+}
+
