@@ -339,18 +339,7 @@
       "correctIndex": 0,
       "explanation": "Vitamin B₇-এর অভাবে একজিমা ও চর্মরোগ হয়[span_28](start_span)[span_28](end_span)।"
     },
-    {
-      "id": 29,
-      "question": "ডিমের কুসুম, যকৃৎ ও চীনাবাদাম কোন ভিটামিনের উৎস?",
-      "options": [
-        "Vitamin B₇",
-        "Vitamin C",
-        "Vitamin B₁",
-        "Vitamin K"
-      ],
-      "correctIndex": 0,
-      "explanation": "ডিমের কুসুম, যকৃৎ ও চীনাবাদাম Vitamin B₇-এর উৎস[span_29](start_span)[span_29](end_span)।"
-    },
+    
     {
       "id": 30,
       "question": "Vitamin B₉-এর রাসায়নিক নাম কী?",
@@ -363,18 +352,7 @@
       "correctIndex": 0,
       "explanation": "Vitamin B₉-এর রাসায়নিক নাম ফলিক এসিড[span_30](start_span)[span_30](end_span)।"
     },
-    {
-      "id": 31,
-      "question": "সবুজ শাকসবজি, রুটি ও যকৃৎ কোন ভিটামিনের উৎস?",
-      "options": [
-        "Vitamin B₉",
-        "Vitamin C",
-        "Vitamin D",
-        "Vitamin E"
-      ],
-      "correctIndex": 0,
-      "explanation": "সবুজ শাকসবজি, রুটি ও যকৃৎ Vitamin B₉-এর উৎস[span_31](start_span)[span_31](end_span)।"
-    },
+
     {
       "id": 32,
       "question": "Vitamin B₁₂-এর রাসায়নিক নাম কী?",
@@ -399,18 +377,7 @@
       "correctIndex": 0,
       "explanation": "Vitamin B₁₂-এর অভাবে রক্তশূন্যতা হয়[span_33](start_span)[span_33](end_span)।"
     },
-    {
-      "id": 34,
-      "question": "যকৃৎ, দুধ, মাছ, মাংস, ডিম, পনির ও বৃক্ক কোন ভিটামিনের উৎস?",
-      "options": [
-        "Vitamin B₁₂",
-        "Vitamin C",
-        "Vitamin E",
-        "Vitamin B₁"
-      ],
-      "correctIndex": 0,
-      "explanation": "যকৃৎ, দুধ, মাছ, মাংস, ডিম, পনির ও বৃক্ক Vitamin B₁₂-এর উৎস[span_34](start_span)[span_34](end_span)।"
-    },
+    
     {
       "id": 35,
       "question": "Vitamin C-এর রাসায়নিক নাম কী?",
@@ -711,42 +678,7 @@
       "correctIndex": 0,
       "explanation": "এগুলো Vitamin A-এর উৎসের তালিকায় রয়েছে[span_59](start_span)[span_59](end_span)।"
     },
-    {
-      "id": 60,
-      "question": "যকৃৎ, ডিম, দুধ, অঙ্কুরিত বীজ, গাছের কচি ডগা ও সবুজ শাক-সবজি কোন ভিটামিনের উৎস?",
-      "options": [
-        "Vitamin B₂",
-        "Vitamin D",
-        "Vitamin K",
-        "Vitamin C"
-      ],
-      "correctIndex": 0,
-      "explanation": "এগুলো Vitamin B₂-এর উৎসে দেওয়া আছে[span_60](start_span)[span_60](end_span)।"
-    },
-    {
-      "id": 61,
-      "question": "মাংস, যকৃৎ, আটা, ডাল, বাদাম, তেলবীজ ও ছোলা কোন ভিটামিনের উৎসে উল্লেখ আছে?",
-      "options": [
-        "Vitamin B₅",
-        "Vitamin C",
-        "Vitamin A",
-        "Vitamin K"
-      ],
-      "correctIndex": 0,
-      "explanation": "এগুলো Vitamin B₅-এর উৎসের সারণিতে রয়েছে[span_61](start_span)[span_61](end_span)।"
-    },
-    {
-      "id": 62,
-      "question": "চাল, আটা, মাছ, মাংস, শাক-সবজি, ছোলা, কলা, বাদাম ও মাশরুম কোন ভিটামিনের উৎস?",
-      "options": [
-        "Vitamin B₆",
-        "Vitamin D",
-        "Vitamin E",
-        "Vitamin K"
-      ],
-      "correctIndex": 0,
-      "explanation": "এগুলো Vitamin B₆-এর উৎসে উল্লেখ করা হয়েছে[span_62](start_span)[span_62](end_span)।"
-    },
+    
     {
       "id": 63,
       "question": "নিচের কোনটি চর্বিতে দ্রবণীয় ভিটামিন নয়?",
