@@ -15,30 +15,7 @@
       "correctIndex": 0,
       "explanation": ""
     },
-    {
-      "id": 2,
-      "question": "যে ভাইরাসে নিউক্লিক এসিড হিসেবে DNA থাকে, তাদের কী বলে?",
-      "options": [
-        "RNA ভাইরাস",
-        "DNA ভাইরাস",
-        "রেট্রোভাইরাস",
-        "ফাজ ভাইরাস"
-      ],
-      "correctIndex": 1,
-      "explanation": ""
-    },
-    {
-      "id": 3,
-      "question": "যে ভাইরাসে নিউক্লিক এসিড হিসেবে RNA থাকে, তাদের কী বলে?",
-      "options": [
-        "DNA ভাইরাস",
-        "RNA ভাইরাস",
-        "ভিরয়েড",
-        "প্রিয়ন"
-      ],
-      "correctIndex": 1,
-      "explanation": ""
-    },
+   
     {
       "id": 4,
       "question": "নিচের কোনটি DNA ভাইরাসের উদাহরণ?",
@@ -387,18 +364,7 @@
       "correctIndex": 0,
       "explanation": ""
     },
-    {
-      "id": 33,
-      "question": "ব্যাকটেরিয়া রোধক ফিল্টারের মধ্য দিয়ে কী পাস হতে পারে না?",
-      "options": [
-        "ব্যাকটেরিয়া",
-        "ভাইরাস",
-        "ভিরয়েড",
-        "প্রিয়ন"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
+    
     {
       "id": 34,
       "question": "ভাইরাস কোন প্রকৃতির কণা?",
@@ -531,30 +497,8 @@
       "correctIndex": 0,
       "explanation": ""
     },
-    {
-      "id": 45,
-      "question": "ব্যাকটেরিয়ার কোষের উপাদান ব্যবহার করে T_2 ফাজ কী তৈরি করে?",
-      "options": [
-        "ভাইরাসের অসংখ্য প্রতিলিপি",
-        "নতুন ব্যাকটেরিয়া কোষ",
-        "ক্লোরোফিল",
-        "অ্যান্টিবায়োটিক"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
-    {
-      "id": 46,
-      "question": "এক সময় ব্যাকটেরিয়া দেহ বিদীর্ণ করে কী বের হয়ে আসে?",
-      "options": [
-        "নতুন ভাইরাসগুলো",
-        "কেবল DNA অণু",
-        "প্রোটিন কণা",
-        "স্পোর"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
+  
+      
     {
       "id": 47,
       "question": "মাত্র কত মিনিটে T_2 ফাজ নিজেদের প্রায় ৩০০টি কপি তৈরি করতে পারে?",
@@ -567,18 +511,7 @@
       "correctIndex": 0,
       "explanation": ""
     },
-    {
-      "id": 48,
-      "question": "প্রতিটি T_2 ভাইরাস পরবর্তীতে কী করে?",
-      "options": [
-        "নতুন ব্যাকটেরিয়াকে আক্রমণ করে",
-        "উদ্ভিদের পাতায় সালোকসংশ্লেষণ করে",
-        "মাটিতে জৈব সার তৈরি করে",
-        "নিষ্ক্রিয় স্ফটিকে পরিণত হয়"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
+    
     {
       "id": 49,
       "question": "নিচের কোনটি T_2 ফাজ-এর গঠনগত অংশ নয়?",
@@ -698,151 +631,8 @@
       ],
       "correctIndex": 0,
       "explanation": ""
-    },
-    {
-      "id": 59,
-      "question": "জলাতঙ্ক রোগের রোগসৃষ্টিকারী ভাইরাসের নাম কী?",
-      "options": [
-        "Rabis Virus",
-        "Flavivirus",
-        "Ebolavirus",
-        "Nipah Virus"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
-    {
-      "id": 60,
-      "question": "এইডস (AIDS) রোগের জন্য দায়ী ভাইরাস কোনটি?",
-      "options": [
-        "HIV Virus",
-        "Poliomyelitis",
-        "Zika Virus",
-        "Mumps Virus"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
-    {
-      "id": 61,
-      "question": "ডেঙ্গু জ্বর সৃষ্টিকারী ভাইরাসের নাম কী?",
-      "options": [
-        "Flavivirus",
-        "Rabis Virus",
-        "Rubeola Virus",
-        "Influenza Virus"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
-    {
-      "id": 62,
-      "question": "জিকা জ্বর সৃষ্টিকারী ভাইরাস কোনটি?",
-      "options": [
-        "Zika Virus",
-        "Ebolavirus",
-        "Nipah Virus",
-        "HIV Virus"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
-    {
-      "id": 63,
-      "question": "ইবোলা রোগসৃষ্টিকারী ভাইরাস কোনটি?",
-      "options": [
-        "Ebolavirus",
-        "Flavivirus",
-        "Zika Virus",
-        "Rubeola Virus"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
-    {
-      "id": 64,
-      "question": "নিপাহ রোগ সৃষ্টিকারী ভাইরাস কোনটি?",
-      "options": [
-        "Nipah Virus",
-        "Rabis Virus",
-        "HIV Virus",
-        "Poliomyelitis"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
-    {
-      "id": 65,
-      "question": "বার্ড ফ্লু রোগসৃষ্টিকারী ভাইরাস কোনটি?",
-      "options": [
-        "H_5N_1",
-        "H_1N_1",
-        "Flavivirus",
-        "Zika Virus"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
-    {
-      "id": 66,
-      "question": "সোয়াইন ফ্লু রোগসৃষ্টিকারী ভাইরাস কোনটি?",
-      "options": [
-        "H_1N_1",
-        "H_5N_1",
-        "Nipah Virus",
-        "Ebolavirus"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
-    {
-      "id": 67,
-      "question": "মাম্পস রোগসৃষ্টিকারী ভাইরাস কোনটি?",
-      "options": [
-        "Mumps Virus",
-        "Rubeola Virus",
-        "Influenza Virus",
-        "Rabies Virus"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
-    {
-      "id": 68,
-      "question": "ইনফ্লুয়েঞ্জা (Flu) রোগসৃষ্টিকারী ভাইরাস কোনটি?",
-      "options": [
-        "Influenza Virus",
-        "Mumps Virus",
-        "Flavivirus",
-        "HIV Virus"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
-    {
-      "id": 69,
-      "question": "মুরগির রানীক্ষেত (নিউক্যাসল) রোগের কারণ কোন ভাইরাস?",
-      "options": [
-        "Newcastle disease virus (NDV)",
-        "Variola Virus",
-        "Herpes Virus",
-        "Zika Virus"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
-    },
-    {
-      "id": 70,
-      "question": "জলবসন্ত (Chicken pox) ও জন্ডিস (Jaundice) কোন রোগের তালিকায় স্থান পেয়েছে?",
-      "options": [
-        "DNA ও RNA ভাইরাসজনিত রোগের ছকে",
-        "উদ্ভিদের ভাইরাসজনিত রোগের ছকে",
-        "ব্যাকটেরিয়াজনিত রোগের ছকে",
-        "ভিরয়েডজনিত রোগের ছকে"
-      ],
-      "correctIndex": 0,
-      "explanation": ""
     }
+    
   ]
 }
 
